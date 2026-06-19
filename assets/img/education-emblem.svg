@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Ebor Education emblem">
+  <defs>
+    <style>
+      .ring{fill:none;stroke:#00B8C9;stroke-width:3}
+      .navy{fill:#0A1D3D}
+      .teal{fill:#00B8C9}
+      .wm{font-family:'Poppins',Arial,sans-serif;font-weight:700;letter-spacing:2px}
+    </style>
+  </defs>
+  <circle cx="100" cy="100" r="96" class="ring"/>
+  <circle cx="100" cy="100" r="88" fill="#fff"/>
+  <!-- open book mark -->
+  <g transform="translate(100 78)">
+    <path class="navy" d="M-34 -4 C-22 -14 -6 -14 0 -7 C6 -14 22 -14 34 -4 L34 16 C22 8 6 8 0 15 C-6 8 -22 8 -34 16 Z"/>
+    <path class="teal" d="M0 -7 C6 -14 22 -14 34 -4 L34 16 C22 8 6 8 0 15 Z"/>
+  </g>
+  <text x="100" y="138" text-anchor="middle" class="wm navy" font-size="20">EBOR</text>
+  <text x="100" y="158" text-anchor="middle" class="wm teal" font-size="12">EDUCATION</text>
+  <text x="100" y="174" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="6.5" letter-spacing="1.5" fill="#6B7280">LEARNING &amp; DEVELOPMENT</text>
+</svg>
